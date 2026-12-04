@@ -19,4 +19,5 @@ Might start playing around with Inkling 2 Mini once I am done with that.
 Felt like I ended up as pure "Architect" in my bigger projects so I am building my own chess engine without having AI write anything for me while
 also teaching myself more C++ on the way.
 Goal is to just end up with an engine that can reliably beat me (~1500 Elo).
+
 [![VSCaraoke](https://github.com/Grimjoff/VSCaraoke/raw/main/docs/preview.gif)](https://github.com/Grimjoff/VSCaraoke)
